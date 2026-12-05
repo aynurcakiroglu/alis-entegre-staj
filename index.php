@@ -17,7 +17,7 @@ $sonUrunler = $sonUrunlerSorgu->fetchAll(PDO::FETCH_ASSOC);
 ?>
 
 <section class="hero">
-    <div style="background-color: #ffffff; display: inline-flex; align-items: center; justify-content: center; width: 680px; height: 95px; overflow: hidden; border-radius: 10px; margin-bottom: 22px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);">
+    <div style="background-color: #ffffff; display: inline-flex; align-items: center; justify-content: center; width: 680px; max-width: 100%; height: 95px; overflow: hidden; border-radius: 10px; margin-bottom: 22px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);">
         <img src="assets/images/logo.png" alt="Alis Entegre Logo" style="width: 130px; height: auto;">
     </div>
     <h2>Yaşam Alanlarınıza Özel Mobilya Tasarımları</h2>
