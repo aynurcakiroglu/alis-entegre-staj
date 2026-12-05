@@ -1,0 +1,5 @@
+# Klasör içeriğinin tarayıcıda listelenmesini engelle
+Options -Indexes
+
+# Özel 404 hata sayfası (Canlı sunucuda /alis-entegre kısmını kaldırıp sadece /404.php yapın)
+ErrorDocument 404 /alis-entegre/404.php

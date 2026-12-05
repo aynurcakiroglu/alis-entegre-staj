@@ -1,0 +1,41 @@
+================================================================
+ALİS ENTEGRE WEB SİTESİ - YÖNETİM PANELİ KULLANIM KILAVUZU
+================================================================
+
+1. YÖNETİM PANELİNE GİRİŞ
+- Tarayıcıdan site adresinin sonuna "/admin/login.php" ekleyerek giriş ekranını açın.
+  (Örn: https://www.alisentegre.com.tr/admin/login.php)
+- Kullanıcı Adı: admin
+- İlk Şifre: alis1234
+- Güvenlik için üst menüdeki "Şifre Değiştir" bölümünden ilk girişten sonra şifrenizi güncellemeniz önerilir.
+- Güvenlik Notu: Art arda 5 kez hatalı şifre girilirse sistem 60 saniye girişi kilitler.
+
+2. ÖZET EKRANI
+- Giriş yaptığınızda toplam ürün, kategori, toplam teklif ve henüz dönüş yapılmamış
+  "Bekleyen Yeni Teklif" sayısını ile son 5 talebi doğrudan görebilirsiniz.
+
+3. KATEGORİ YÖNETİMİ (Kategoriler Sekmesi)
+- Yeni bir mobilya grubu (ör. Vestiyer, Yemek Odası) açmak için soldaki formu doldurup "Kategoriyi Ekle" butonuna basın.
+- Mevcut bir kategorinin adını/açıklamasını değiştirmek için sağdaki listeden "Düzenle"ye tıklayın.
+- İçinde ürün bulunan bir kategori yanlışlıkla silinemez; önce içindeki ürünler silinmelidir.
+
+4. ÜRÜN EKLEME, FOTOĞRAF GÜNCELLEME VE SİLME (Ürün Yönetimi Sekmesi)
+- Yeni Ürün Ekleme: Kategori seçin, ürün adını, (varsa) ölçü ve malzemesini yazıp açıklamasını ekleyin.
+  "Ürün Fotoğrafı" kısmından JPG, PNG veya WEBP formatında fotoğraf seçip "Ürünü Kaydet"e basın.
+- Sonradan Fotoğraf Ekleme / Düzenleme: Mevcut listeden ürünün yanındaki "Düzenle" linkine tıklayın.
+  Fotoğrafı henüz yüklenmemiş ürünlere (ör. özel tasarım kahve köşesi) dilediğiniz zaman buradan fotoğraf ekleyebilirsiniz.
+- Arama: Tablonun üstündeki kategori seçimi ve arama kutusundan ürünleri hızlıca bulabilirsiniz.
+
+5. GELEN TEKLİF TALEPLERİ (Teklif Talepleri Sekmesi)
+- Müşterilerin iletişim formundan gönderdiği tüm talepler burada listelenir.
+- Üstteki butonlarla "Tümü", "Bekleyen (Yeni)" ve "Dönüş Yapıldı" olarak filtreleme yapabilirsiniz.
+- Müşteriye geri dönüş yaptığınızda satırın yanındaki "Dönüş Yapıldı" linkine tıklayarak durumu güncelleyin.
+- Sağ üstteki "Excel (CSV) İndir" butonuyla tüm müşteri taleplerini Excel dosyası olarak bilgisayarınıza indirebilirsiniz.
+
+6. PROJE MALİYET VE TEKLİF HESAPLAMA (Maliyet Hesapla Sekmesi)
+- Dışarıdan alınan malzeme, aksesuar, atölye işçiliği ve nakliye giderlerini girip kâr ve KDV oranını seçerek "Hesapla"ya basın.
+- Sağda çıkan özeti "Excel (CSV) İndir" ile tabloya dönüştürebilir veya "Yazdır / PDF" butonuyla Alis Entegre logolu PDF teklif özeti alabilirsiniz.
+
+7. GÜVENLİ ÇIKIŞ
+- İşleminiz bittiğinde sağ üstteki "Çıkış Yap" linkine tıklayarak oturumu kapatın.
+================================================================

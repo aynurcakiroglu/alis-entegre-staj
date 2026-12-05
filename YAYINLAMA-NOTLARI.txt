@@ -1,0 +1,18 @@
+ALİS ENTEGRE (www.alisentegre.com.tr) CANLI YAYINLAMA ADIMLARI
+
+1. Domain ve Hosting:
+   - "alisentegre.com" alan adı ve PHP 8+ / MySQL destekli hosting paketi tanımlanır.
+   - SSL sertifikası (HTTPS) hosting panelinden aktif edilir.
+
+2. Veritabanı Kurulumu:
+   - Hosting panelinden (cPanel / Plesk) yeni bir MySQL veritabanı ve kullanıcı oluşturulur.
+   - phpMyAdmin üzerinden "alis_entegre_db.sql" yedek dosyası "İçe Aktar (Import)" ile yüklenir.
+
+3. Bağlantı ve Ayar Güncellemeleri:
+   - "includes/db.php" içindeki $dbname, $username ve $password alanları yeni hosting bilgileriyle güncellenir.
+   - ".htaccess" dosyasındaki "ErrorDocument 404 /alis-entegre/404.php" satırı "ErrorDocument 404 /404.php" yapılır.
+   - "includes/footer.php" ve "urun-detay.php" içindeki WhatsApp numarası (905XXXXXXXXX) firmanın gerçek hattıyla güncellenir.
+
+4. Dosyaların Yüklenmesi:
+   - Tüm proje dosyaları (yedek/not dosyaları hariç) FTP veya Dosya Yöneticisi üzerinden "public_html" dizinine yüklenir.
+   - "assets/images" klasörüne yazma izni (755) verilir.
